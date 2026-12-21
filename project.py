@@ -21,6 +21,7 @@ def main():
     des_lat, des_long = get_latitude_and_longtitude(destination) 
         
     distance = flight_distance(dep_lat, dep_long, des_lat, des_long)
+    print(distance)
     cowsay.tux(f"✈️  Distance [{departure["iata"]} -> {destination["iata"]}] is {distance:,.0f} miles!!")
     draw_the_map(dep_lat, dep_long, des_lat, des_long)
     plt.savefig(f"{departure["iata"]}_to_{destination["iata"]}.png")
