@@ -88,7 +88,7 @@ def flight_distance(d1_lat, d1_long, d2_lat, d2_long):
     # Convert from degrees to radians beacause sin and cos use radians 
     del_lat = math.radians(d1_lat - d2_lat)
     del_long = math.radians(d1_long - d2_long)
-    R = 3958.8 # Earth's mean radius in km
+    R = 3958.8 # Earth's mean radius in miles
     
     # Haversine formula: a = sin²(Δlat/2) + cos(lat1)·cos(lat2)·sin²(Δlong/2)
     a = math.sin(del_lat/2) ** 2 + math.cos(math.radians(d1_lat)) * math.cos(math.radians(d2_lat)) * math.sin(del_long/2) ** 2
