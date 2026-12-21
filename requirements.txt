@@ -1,0 +1,4 @@
+cartopy
+cowsay
+matplotlib
+pytest
